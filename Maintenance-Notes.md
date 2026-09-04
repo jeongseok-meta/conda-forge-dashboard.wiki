@@ -13,6 +13,7 @@ Last reconciled: **2026-09-03 PDT**
 | Item | Current state | Next action |
 |---|---|---|
 | Mitsuba 3.9.1 staged-recipes [#34697](https://github.com/conda-forge/staged-recipes/pull/34697) | Current head [8bb057c19db3](https://github.com/jeongseok-meta/staged-recipes/commit/8bb057c19db37f2daae13cdc750d913a9d6b6129) merges current staged-recipes `main` and replaces the temporary per-Python Dr.Jit hashes with the semantic `cuda129_py*` Linux and `cpu_py*` macOS selectors delivered by [drjit-cpp #52](https://github.com/conda-forge/drjit-cpp-feedstock/pull/52). Linux and macOS Python 3.11-3.13 render and solve with exact runtime pins. Lint, skip, and fast-finish checks pass; the replacement platform builds are active. | Monitor current-head CI and inspect the first concrete failure. The independent Python/C review request is already posted, so do not duplicate it while CI runs. |
+| VRS installed CMake package [#263](https://github.com/facebookresearch/vrs/pull/263) | Current upstream `main` was merged additively at [74c0ac4ae571](https://github.com/jeongseok-meta/vrs/commit/74c0ac4ae5713e459cfe26ebd8fce55a3e8edcfe). The installed downstream CMake consumer rebuilt successfully after the refresh, and the public upstream matrix is queued on that head. | Monitor the refreshed matrix and address only failures attributable to the package-export change. Post a concise review update after the current head is green. |
 
 ## Waiting for Review or a Time Gate
 

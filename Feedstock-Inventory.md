@@ -15,8 +15,8 @@ Canonical current-state table for tracked conda-forge feedstocks.
 | 2025 | 39 |
 | 2024 | 15 |
 | Feedstocks I Co-Maintain | 21 |
-| Feedstocks I Contribute To | 27 |
-| Total Listed | 108 |
+| Feedstocks I Contribute To | 28 |
+| Total Listed | 109 |
 
 Platforms reflect latest verified Anaconda artifacts. Status definitions, recipe states, and platform tokens are defined in [Dashboard Conventions](Dashboard-Conventions). Feedstock-specific evidence and follow-ups live in [Maintenance Notes](Maintenance-Notes).
 
@@ -127,6 +127,7 @@ Platforms reflect latest verified Anaconda artifacts. Status definitions, recipe
 
 | Feedstock | Attention | Recipe | Platforms | Downloads | Open Issues | Open PRs |
 | --- | :---: | :---: | --- | --- | --- | --- |
+| [btop-feedstock](https://github.com/conda-forge/btop-feedstock) | 🟡 Linux PPC is absent despite upstream's [PowerPC64 release artifact](https://github.com/aristocratos/btop/releases/tag/v1.4.7); Windows is intentionally skipped because [btop4win remains a separate project](https://github.com/aristocratos/btop4win/issues/46#issuecomment-2984851899) | `v1` | `l64 la64 osx arm` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/btop.svg)](https://anaconda.org/conda-forge/btop) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/btop-feedstock?label=open%20issues)](https://github.com/conda-forge/btop-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/btop-feedstock?label=open%20PRs)](https://github.com/conda-forge/btop-feedstock/pulls) |
 | [cgal-feedstock](https://github.com/conda-forge/cgal-feedstock) | 🟢 | `v0` | `all` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/cgal.svg)](https://anaconda.org/conda-forge/cgal) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/cgal-feedstock?label=open%20issues)](https://github.com/conda-forge/cgal-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/cgal-feedstock?label=open%20PRs)](https://github.com/conda-forge/cgal-feedstock/pulls) |
 | [emacs-feedstock](https://github.com/conda-forge/emacs-feedstock) | 🟡 Windows [#54](https://github.com/conda-forge/emacs-feedstock/issues/54) remains blocked after prior [#96](https://github.com/conda-forge/emacs-feedstock/pull/96) closed and its helper's [initial publication build failed](https://dev.azure.com/conda-forge/feedstock-builds/_build/results?buildId=1254756); [Linux Arm/PPC not enabled](https://github.com/conda-forge/emacs-feedstock/tree/main/.ci_support) | `v1` | `l64 osx arm` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/emacs.svg)](https://anaconda.org/conda-forge/emacs) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/emacs-feedstock?label=open%20issues)](https://github.com/conda-forge/emacs-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/emacs-feedstock?label=open%20PRs)](https://github.com/conda-forge/emacs-feedstock/pulls) |
 | [ezc3d-feedstock](https://github.com/conda-forge/ezc3d-feedstock) | 🟢 | `v1` | `all` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/ezc3d.svg)](https://anaconda.org/conda-forge/ezc3d) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/ezc3d-feedstock?label=open%20issues)](https://github.com/conda-forge/ezc3d-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/ezc3d-feedstock?label=open%20PRs)](https://github.com/conda-forge/ezc3d-feedstock/pulls) |

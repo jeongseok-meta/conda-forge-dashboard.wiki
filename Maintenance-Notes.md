@@ -72,6 +72,7 @@ No author-actionable current-head build or review failure is open.
 ## Standing Rules
 
 - Never force-push managed branches; preserve review history with additive commits.
+- Keep automatic branch deletion disabled on conda-forge feedstocks. The current [branch-retention policy](https://github.com/conda-forge/conda-forge.github.io/issues/1972) preserves build provenance; archive obsolete branches as tags through the documented `admin-requests` workflow instead.
 - For a co-maintained feedstock, wait two days after a green current head unless all other maintainers have been inactive for months. Recheck head/base SHAs, CI, and reviews immediately before merge.
 - For staged-recipes updates, merge current upstream `main` before pushing, keep manual edits separate, and inspect the first concrete CI failure immediately. Reply to inline review threads only after the current head is green and the comment is actually addressed.
 - Use full commit SHAs as GitHub links. Keep PR descriptions and comments rendered with real newlines.

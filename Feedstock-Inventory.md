@@ -10,13 +10,13 @@ Canonical current-state table for tracked conda-forge feedstocks.
 
 | Group | Feedstocks |
 | --- | ---: |
-| Feedstocks I Created | 60 |
-| 2026 | 6 |
+| Feedstocks I Created | 61 |
+| 2026 | 7 |
 | 2025 | 39 |
 | 2024 | 15 |
 | Feedstocks I Co-Maintain | 22 |
 | Feedstocks I Contribute To | 29 |
-| Total Listed | 111 |
+| Total Listed | 112 |
 
 Platforms reflect latest verified Anaconda artifacts. Status definitions, recipe states, and platform tokens are defined in [Dashboard Conventions](Dashboard-Conventions). Feedstock-specific evidence and follow-ups live in [Maintenance Notes](Maintenance-Notes).
 
@@ -30,6 +30,7 @@ Platforms reflect latest verified Anaconda artifacts. Status definitions, recipe
 | [gpytoolbox-feedstock](https://github.com/conda-forge/gpytoolbox-feedstock) | 🟢 | `v1` | `all` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/gpytoolbox.svg)](https://anaconda.org/conda-forge/gpytoolbox) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/gpytoolbox-feedstock?label=open%20issues)](https://github.com/conda-forge/gpytoolbox-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/gpytoolbox-feedstock?label=open%20PRs)](https://github.com/conda-forge/gpytoolbox-feedstock/pulls) |
 | [mmpose-feedstock](https://github.com/conda-forge/mmpose-feedstock) | 🟢 | `v1` | `noarch` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/mmpose.svg)](https://anaconda.org/conda-forge/mmpose) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/mmpose-feedstock?label=open%20issues)](https://github.com/conda-forge/mmpose-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/mmpose-feedstock?label=open%20PRs)](https://github.com/conda-forge/mmpose-feedstock/pulls) |
 | [mmpretrain-feedstock](https://github.com/conda-forge/mmpretrain-feedstock) | 🟢 | `v1` | `noarch` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/mmpretrain.svg)](https://anaconda.org/conda-forge/mmpretrain) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/mmpretrain-feedstock?label=open%20issues)](https://github.com/conda-forge/mmpretrain-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/mmpretrain-feedstock?label=open%20PRs)](https://github.com/conda-forge/mmpretrain-feedstock/pulls) |
+| [opensim-feedstock](https://github.com/conda-forge/opensim-feedstock) | 🟡 Initial 4.5.2 [publication](https://github.com/conda-forge/opensim-feedstock/actions/runs/33897810694) is in progress; Apple Silicon is locally validated, while Linux Arm/PPC await dependency coverage | `v1` | `l64 osx win` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/opensim.svg)](https://anaconda.org/conda-forge/opensim) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/opensim-feedstock?label=open%20issues)](https://github.com/conda-forge/opensim-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/opensim-feedstock?label=open%20PRs)](https://github.com/conda-forge/opensim-feedstock/pulls) |
 | [pyroomacoustics-feedstock](https://github.com/conda-forge/pyroomacoustics-feedstock) | 🟢 | `v1` | `all` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/pyroomacoustics.svg)](https://anaconda.org/conda-forge/pyroomacoustics) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/pyroomacoustics-feedstock?label=open%20issues)](https://github.com/conda-forge/pyroomacoustics-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/pyroomacoustics-feedstock?label=open%20PRs)](https://github.com/conda-forge/pyroomacoustics-feedstock/pulls) |
 | [quadrants-feedstock](https://github.com/conda-forge/quadrants-feedstock) | 🟢 | `v1` | `l64 la64 osx arm win` | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/quadrants.svg)](https://anaconda.org/conda-forge/quadrants) | [![Open Issues](https://img.shields.io/github/issues/conda-forge/quadrants-feedstock?label=open%20issues)](https://github.com/conda-forge/quadrants-feedstock/issues) | [![Open PRs](https://img.shields.io/github/issues-pr/conda-forge/quadrants-feedstock?label=open%20PRs)](https://github.com/conda-forge/quadrants-feedstock/pulls) |
 

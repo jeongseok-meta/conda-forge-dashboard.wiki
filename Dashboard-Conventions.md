@@ -61,7 +61,8 @@ For `linux-ppc64le`, follow the maintainer-discretion guidance in [conda-forge.g
 2. Update the smallest affected row in [Feedstock Inventory](Feedstock-Inventory).
 3. Add or revise [Maintenance Notes](Maintenance-Notes) only for work that still needs attention: active PR evidence, blockers, time gates, ordered follow-ups, or release-triggered cleanup.
 4. Keep row language compact; link evidence instead of copying long investigation text into the inventory.
-5. After editing, check heading structure, internal wiki links, and row counts before publishing.
+5. Keep the public wiki limited to public evidence. Before publishing, scan for absolute local paths, private hostnames or URLs, non-public review/task identifiers, and private coordination details.
+6. After editing, check heading structure, internal wiki links, and row counts before publishing.
 
 ## Scaling Rules
 

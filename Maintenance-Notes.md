@@ -91,7 +91,7 @@ Last reconciled: **2026-09-05 PDT**
 ## Standing Rules
 
 - Never force-push managed branches; preserve review history with additive commits.
-- Keep automatic branch deletion disabled on conda-forge feedstocks. The current [branch-retention policy](https://github.com/conda-forge/conda-forge.github.io/issues/1972) preserves build provenance; archive obsolete branches as tags through the documented `admin-requests` workflow instead.
+- Keep automatic branch deletion disabled on conda-forge feedstocks. The current [branch-retention policy](https://github.com/conda-forge/conda-forge.github.io/issues/1972) preserves build provenance; archive obsolete branches as tags through the documented [`admin-requests` workflow](https://github.com/conda-forge/admin-requests#archive-or-unarchive-a-branch-on-a-feedstock) instead.
 - For a co-maintained feedstock, wait two days after a green current head unless all other maintainers have been inactive for months. Recheck head/base SHAs, CI, and reviews immediately before merge.
 - For staged-recipes updates, do not merge upstream `main` merely because the branch is behind. Update additively when there is a merge conflict, a maintainer request, or a concrete base-related blocker; keep manual edits separate and inspect the first concrete CI failure immediately. Reply to each review thread once its verdict is clear, the requested action is implemented, and the relevant local check passes; do not postpone the acknowledgement solely for the full hosted matrix, but follow up if CI changes the verdict.
 - Use full commit SHAs as GitHub links. Keep PR descriptions and comments rendered with real newlines.

@@ -13,6 +13,7 @@ Last reconciled: **2026-09-10 PDT**
 | Item | Current state | Next action |
 |---|---|---|
 | CGAL Python package metadata [#109](https://github.com/conda-forge/cgal-feedstock/pull/109) | Draft at [6b05fbf65bce](https://github.com/jeongseok-meta/cgal-feedstock/commit/6b05fbf65bcef3f35b3d7e631394662e20451b58) installs the missing Python distribution metadata, enables `pip check`, and adds upstream development/documentation links. A local Linux/Python 3.13 build and package tests pass, the Linux AArch64 cross-solve passes, and all 31 hosted checks are green. | After approval, mark the PR ready for review. |
+| Momentum package metadata [#308](https://github.com/conda-forge/momentum-feedstock/pull/308) | Draft at [673f80d3cb96](https://github.com/jeongseok-meta/momentum-feedstock/commit/673f80d3cb96557de6aaf1a00d172dcb5340e8f5) fixes the installed PyMomentum version and dependency metadata, removes duplicate Windows DLLs and unused build dependencies, and keeps OpenUSD builds on a compatible TBB line. The full local Linux CPU build and package tests pass; hosted CI is running. | Keep the PR draft while CI runs and address any current-head failures. |
 
 ## Waiting for Review or a Time Gate
 

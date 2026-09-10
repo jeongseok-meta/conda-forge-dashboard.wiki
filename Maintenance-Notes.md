@@ -2,7 +2,7 @@
 
 Public queue for work that still needs attention. This is not a history log: verify live state before acting, update stale evidence, and delete an entry as soon as no follow-up remains.
 
-Last reconciled: **2026-09-09 PDT**
+Last reconciled: **2026-09-10 PDT**
 
 - [Home](Home)
 - [Feedstock Inventory](Feedstock-Inventory)
@@ -10,9 +10,7 @@ Last reconciled: **2026-09-09 PDT**
 
 ## Active Work
 
-| Item | Current evidence | Next action |
-|---|---|---|
-| LIEF recipe v1 [#82](https://github.com/conda-forge/lief-feedstock/pull/82) | Draft head [9ccbb0c58da2](https://github.com/jeongseok-meta/lief-feedstock/commit/9ccbb0c58da2f2caed0b747c92e5f1e8d3098077) migrates the split outputs to recipe v1 and `rattler-build`. All 14 generated configurations render, an idempotent rerender and a local Linux Python 3.14 build pass, and all 17 hosted checks are green. | After approval, mark the PR ready for review. |
+None.
 
 ## Waiting for Review or a Time Gate
 
@@ -52,7 +50,7 @@ Last reconciled: **2026-09-09 PDT**
 | libxml2 recipe v1 | Existing [#155](https://github.com/conda-forge/libxml2-feedstock/pull/155) is draft/conflicting. Upstream [rattler-build#2587](https://github.com/prefix-dev/rattler-build/issues/2587) remains open; [rattler-build#2809](https://github.com/prefix-dev/rattler-build/pull/2809) proposes globally configured `force_use_keys` and currently has a green matrix. | Wait for the upstream tooling decision and an explicit author handoff before replacing or changing #155. |
 | PyTorch CPU recipe v1 | Owner-controlled [#518](https://github.com/conda-forge/pytorch-cpu-feedstock/pull/518) is conflicting and still carries requested changes. Maintainers asked its author to rebase onto current `main` so the generated CI uses the newer runner configuration. | Wait for the author to resume and rebase; do not duplicate the migration or modify their branch without a handoff. |
 | OpenSim 4.6 follow-up [#3](https://github.com/conda-forge/opensim-feedstock/issues/3) | OpenSim 4.6 calls the Simbody `CableSpan` via-point API added by [simbody/simbody#828](https://github.com/simbody/simbody/pull/828), which merged after Simbody 3.8; 3.8 remains the latest Simbody release. Automated update [#7](https://github.com/conda-forge/opensim-feedstock/pull/7) also showed that the 4.5.2 patch set no longer applies, but refreshing those patches would not address the missing dependency API, so the bot PR was closed with the blocker linked. | After Simbody publishes a release containing #828 and conda-forge packages it, update OpenSim to 4.6, reassess the downstream patches against that source, and avoid carrying the large Simbody API backport downstream. |
-| LIEF Python 3.15 [#81](https://github.com/conda-forge/lief-feedstock/pull/81) | `pydantic-core` 2.48.0 is published for Python 3.15, but current `pydantic` 2.13.5 pins `pydantic-core ==2.46.5`; the [replacement run](https://github.com/conda-forge/lief-feedstock/actions/runs/33956165431) confirms the mismatch. The pydantic-core maintainer records that 2.48.0 becomes usable with [Pydantic 2.14.0](https://github.com/conda-forge/pydantic-core-feedstock/pull/170#issuecomment-5550394621). | Keep #81 open until Pydantic 2.14 is released and packaged, then rerun it without weakening LIEF's required build-backend dependency. |
+| LIEF Python 3.15 [#81](https://github.com/conda-forge/lief-feedstock/pull/81) | Current [Pydantic 2.13.5](https://github.com/conda-forge/pydantic-feedstock/pull/177) still pins `pydantic-core ==2.46.5`, which has no Python 3.15 package. The PR also conflicts after merged recipe-v1 [#82](https://github.com/conda-forge/lief-feedstock/pull/82) replaced `recipe/meta.yaml` with `recipe/recipe.yaml`. | Wait for a Pydantic release compatible with Python 3.15, then regenerate the migration from current v1 `main` rather than reviving the v0 branch. |
 | OpenSim Linux Arm/PPC [#5](https://github.com/conda-forge/opensim-feedstock/issues/5) | Linux AArch64 lacks a `docopt.cpp` package. Linux PPC64LE lacks both `docopt.cpp` and Simbody; PPC also remains maintainer-discretion support under [conda-forge.github.io#2510](https://github.com/conda-forge/conda-forge.github.io/issues/2510). | Add providers only after the missing dependency artifacts exist; require an explicit platform maintainer/champion before enabling PPC. |
 | Filament de-vendoring | Waits for meshoptimizer [#6](https://github.com/conda-forge/meshoptimizer-feedstock/pull/6) to merge and publish expanded-platform artifacts. The NEON fix [google/filament#10358](https://github.com/google/filament/pull/10358) merged on 2026-09-01 as `43d8532`, after the Filament 1.76.0 release. | After meshoptimizer artifacts publish, refresh the dependency cleanup from current Filament `main` and validate all platforms. Keep the NEON backport for 1.76.0, then remove it with the first upstream release containing `43d8532`. |
 | Triton platform gaps | Windows [#44](https://github.com/conda-forge/triton-feedstock/pull/44) has been conflicting and inactive since 2025-02-18. PPC [#41](https://github.com/conda-forge/triton-feedstock/pull/41) is also conflicting; a maintainer [questioned continued support](https://github.com/conda-forge/triton-feedstock/pull/41#issuecomment-2635051247) because CUDA dropped PPC and conda-forge PyTorch does not build it. | Resume Windows only if a contributor refreshes the implementation against current Triton. Revisit PPC only if the dependency/toolchain path becomes viable and a maintainer champions it. |

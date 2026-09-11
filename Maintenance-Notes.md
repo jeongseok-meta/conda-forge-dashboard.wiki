@@ -13,7 +13,7 @@ Last reconciled: **2026-09-10 PDT**
 | Item | Current state | Next action |
 |---|---|---|
 | CGAL Python package metadata [#109](https://github.com/conda-forge/cgal-feedstock/pull/109) | Draft at [6b05fbf65bce](https://github.com/jeongseok-meta/cgal-feedstock/commit/6b05fbf65bcef3f35b3d7e631394662e20451b58) installs the missing Python distribution metadata, enables `pip check`, and adds upstream development/documentation links. A local Linux/Python 3.13 build and package tests pass, the Linux AArch64 cross-solve passes, and all 31 hosted checks are green. | After approval, mark the PR ready for review. |
-| Momentum package metadata [#308](https://github.com/conda-forge/momentum-feedstock/pull/308) | Open at [b7bf66a4c8ec](https://github.com/jeongseok-meta/momentum-feedstock/commit/b7bf66a4c8ece117df347d0fff2efdc52acce6a3) with the PyMomentum metadata fixes, a scoped URDF-header wrapper, and the Windows Ninja generator cleanup. The full local Linux CPU build and package tests pass; fresh hosted CI is starting. | Wait for current-head CI, then request co-maintainer review if green. |
+| Momentum package metadata [#308](https://github.com/conda-forge/momentum-feedstock/pull/308) | Open at [d78c24325c7b](https://github.com/jeongseok-meta/momentum-feedstock/commit/d78c24325c7bfa0174f5239ad0aec3998223ac18) with per-output PyMomentum distribution metadata, a scoped URDF-header wrapper, and the Windows Ninja generator cleanup. The full local Linux CPU build and package tests pass; recipe lint and a current-pin rerender are clean, and current-head CI is running with no failures. | Wait for current-head CI, then request co-maintainer review if green. |
 
 ## Waiting for Review or a Time Gate
 

@@ -13,7 +13,7 @@ Last reconciled: **2026-09-10 PDT**
 | Item | Current state | Next action |
 |---|---|---|
 | CGAL Python package metadata [#109](https://github.com/conda-forge/cgal-feedstock/pull/109) | Draft at [6b05fbf65bce](https://github.com/jeongseok-meta/cgal-feedstock/commit/6b05fbf65bcef3f35b3d7e631394662e20451b58) installs the missing Python distribution metadata, enables `pip check`, and adds upstream development/documentation links. A local Linux/Python 3.13 build and package tests pass, the Linux AArch64 cross-solve passes, and all 31 hosted checks are green. | After approval, mark the PR ready for review. |
-| Momentum package metadata [#308](https://github.com/conda-forge/momentum-feedstock/pull/308) | Draft at [2226bc5aaf79](https://github.com/jeongseok-meta/momentum-feedstock/commit/2226bc5aaf79eadb83da54173ec5cde712fbf0d5) fixes the installed PyMomentum version and dependency metadata, removes duplicate Windows DLLs and unused build dependencies, and keeps OpenUSD builds on a compatible TBB line. The full local Linux CPU build and package tests pass; hosted CI is running. | Keep the PR draft while CI runs and address any current-head failures. |
+| Momentum package metadata [#308](https://github.com/conda-forge/momentum-feedstock/pull/308) | Open at [c95871582eab](https://github.com/jeongseok-meta/momentum-feedstock/commit/c95871582eab407d34c9e81e2dc91a97fcadafc6) with the PyMomentum metadata fixes plus a workaround for the `urdfdom` 6.0.1 Windows header regression. The full local Linux CPU build and package tests pass; fresh hosted CI is starting. | Wait for current-head CI, then request co-maintainer review if green. |
 
 ## Waiting for Review or a Time Gate
 

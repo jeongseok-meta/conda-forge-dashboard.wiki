@@ -12,7 +12,7 @@ Last reconciled: **2026-09-12 PDT**
 
 | Item | Current state | Next action |
 |---|---|---|
-| Genesis feedstock rollout ([staged-recipes #33293](https://github.com/conda-forge/staged-recipes/pull/33293)) | All four dependency feedstocks completed their initial builds and uploaded artifacts, but current conda-forge repodata has not indexed them yet. The first [genesis-world build](https://github.com/conda-forge/genesis-world-feedstock/actions/runs/34696020609) failed while DracoPy was unavailable to the solver. Its 1.3.3 recipe trails upstream [1.4.0](https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.4.0). `python-tetgen` is 0.8.2 versus upstream [0.8.4](https://github.com/pyvista/tetgen/releases/tag/v0.8.4), but Genesis 1.4.0 still pins 0.8.2. | After dependency indexing, update `genesis-world` directly to 1.4.0 and validate it. Handle `python-tetgen` 0.8.4 separately because Genesis still requires 0.8.2. |
+| Genesis 1.4.0 [#3](https://github.com/conda-forge/genesis-world-feedstock/pull/3) | The initial [1.3.3 build](https://github.com/conda-forge/genesis-world-feedstock/actions/runs/34696020609) succeeded on retry and published after dependency indexing. Draft #3 updates to 1.4.0; current head [`58ca426018603d34fb8ad7eed171abaece4571a6`](https://github.com/jeongseok-meta/genesis-world-feedstock/commit/58ca426018603d34fb8ad7eed171abaece4571a6) is mergeable with recipe lint and Linux CI green, including CPU simulation and Xvfb software-rendering assertions. | Review #3. Leave the independent `python-tetgen` 0.8.4 update to its normal bot workflow. |
 
 ## Waiting for Review or a Time Gate
 

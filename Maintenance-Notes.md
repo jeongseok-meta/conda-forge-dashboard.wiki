@@ -8,12 +8,6 @@ Last reconciled: **2026-09-12 PDT**
 - [Feedstock Inventory](Feedstock-Inventory)
 - [Dashboard Conventions](Dashboard-Conventions)
 
-## Active Work
-
-| Item | Current state | Next action |
-|---|---|---|
-| Genesis 1.4.0 [#3](https://github.com/conda-forge/genesis-world-feedstock/pull/3) | The initial [1.3.3 build](https://github.com/conda-forge/genesis-world-feedstock/actions/runs/34696020609) succeeded on retry and published after dependency indexing. Draft #3 updates to 1.4.0; current head [`58ca426018603d34fb8ad7eed171abaece4571a6`](https://github.com/jeongseok-meta/genesis-world-feedstock/commit/58ca426018603d34fb8ad7eed171abaece4571a6) is mergeable with recipe lint and Linux CI green, including CPU simulation and Xvfb software-rendering assertions. | Review #3. Leave the independent `python-tetgen` 0.8.4 update to its normal bot workflow. |
-
 ## Waiting for Review or a Time Gate
 
 | Item | Current evidence | Next action / gate |

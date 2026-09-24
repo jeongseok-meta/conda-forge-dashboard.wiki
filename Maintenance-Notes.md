@@ -2,7 +2,7 @@
 
 Public queue for work that still needs attention. This is not a history log: verify live state before acting, update stale evidence, and delete an entry as soon as no follow-up remains.
 
-Last reconciled: **2026-09-22 PDT**
+Last reconciled: **2026-09-24 PDT**
 
 - [Home](Home)
 - [Feedstock Inventory](Feedstock-Inventory)
@@ -15,6 +15,7 @@ Last reconciled: **2026-09-22 PDT**
 | Gradio 6.28.0 publication [#207](https://github.com/conda-forge/gradio-feedstock/pull/207) | The PR merged as [70e306ccb7d2](https://github.com/conda-forge/gradio-feedstock/commit/70e306ccb7d2f2fe48c0344f4311565c89ea4e29), and the [post-merge build](https://github.com/conda-forge/gradio-feedstock/actions/runs/35521060797) passed and copied `noarch/gradio-6.28.0-pyhcf101f3_0.conda` to the `main` label. The default noarch repodata does not yet expose it. | Wait for that exact artifact to become solver-visible, then remove this row. Do not change the recipe or retry CI while the successful upload is propagating. |
 | nanobind ABI flavoring [#52](https://github.com/conda-forge/nanobind-feedstock/pull/52) | Head [659e13b9f0ae](https://github.com/conda-forge/nanobind-feedstock/commit/659e13b9f0aeb3b21c71e25838af858b4d135f26) is mergeable and all three current-head checks pass. Stable and unstable ABI markers receive distinct build identities and run exports; unqualified requests retain the existing unstable default. [Issue #50](https://github.com/conda-forge/nanobind-feedstock/issues/50) remains open for downstream adoption. | Hold until **2026-09-21 14:06 PDT**, two days after the final current-head check turned green. Then recheck the head, base, checks, and reviews; keep #50 open for downstream flavor migration after #52 merges. |
 | PyMeshLab Python 3.15 [#38](https://github.com/conda-forge/pymeshlab-feedstock/pull/38) | Head [9badbf5f9e95](https://github.com/regro-cf-autotick-bot/pymeshlab-feedstock/commit/9badbf5f9e95b37b224b78ea5dc0875d61b24e0c) adds the Linux-only `libpython` host requirement needed after Python split its shared embedding library. Recipe lint, an idempotent rerender, all 15 Linux render/solve variants, and all 33 current-head hosted checks pass. | Let configured bot automerge proceed; if it does not engage, perform a guarded merge, then verify the Python 3.15 artifacts in repodata. |
+| rawpy Python 3.15 [#16](https://github.com/conda-forge/rawpy-feedstock/pull/16) | Head [5c8a45efbcc0](https://github.com/regro-cf-autotick-bot/rawpy-feedstock/commit/5c8a45efbcc08e2b8742e5fdab0703fced47729d) aligns the recipe with upstream by removing the optional `scikit-image` runtime dependency while retaining the core rawpy/LibRaw package checks. The exact Linux Python 3.15 build and tests pass locally, and all 32 current-head hosted checks plus the linter pass. | Let configured bot automerge proceed; if it does not engage, perform a guarded merge, then verify the 0.27.1 build 1 Python 3.15 artifacts across the six target subdirs. |
 
 ## Waiting for Review
 
